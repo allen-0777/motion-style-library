@@ -2,7 +2,9 @@
 
 長條圖長出來、點出最高值、長條縮成圓點再連成折線，圓點是前後兩段的銜接物。
 
-![preview](preview.jpg)
+[![preview](preview.gif)](preview.mp4)
+
+_GIF 為縮小版（無聲）；點圖可看有配樂的 `preview.mp4`，靜態圖為 `preview.jpg`。_
 
 `preview.mp4`：1080×1920、30 fps、7.5 秒，附 Mografy 內建音樂生成器做的短配樂（可靜音）。
 

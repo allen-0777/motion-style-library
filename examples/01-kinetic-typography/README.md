@@ -2,7 +2,9 @@
 
 只用文字當畫面：遮罩上滑、逐拍切字、逐字浮現、螢光筆掃過關鍵字。
 
-![preview](preview.jpg)
+[![preview](preview.gif)](preview.mp4)
+
+_GIF 為縮小版（無聲）；點圖可看有配樂的 `preview.mp4`，靜態圖為 `preview.jpg`。_
 
 `preview.mp4`：1080×1920、30 fps、7.5 秒，附 Mografy 內建音樂生成器做的短配樂（可靜音）。
 

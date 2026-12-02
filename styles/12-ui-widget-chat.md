@@ -2,6 +2,8 @@
 
 > 用手機介面元件說故事：通知膠囊、聊天泡泡、widget、SaaS 柔和漸層卡片。
 
+![UI／通知／對話泡泡／SaaS 介面（含 3D 立體字） 預覽](../examples/12-ui-widget-chat/preview.gif)
+
 - **Mografy 難易度**：中（★★☆☆☆，作者判斷，未必實測）
 - **整併自**：IG/FB/TikTok S7、X 風格 9；X 風格 5（3D 立體字／超現實合成）因同屬「偏介面／偏品牌的 2.5D 質感」併入並註明
 - **範例碼**：[`examples/12-ui-widget-chat/`](../examples/12-ui-widget-chat/)（自製，MIT）

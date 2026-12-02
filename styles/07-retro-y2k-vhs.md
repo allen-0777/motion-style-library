@@ -2,6 +2,8 @@
 
 > 掃描線、色偏、霓虹、夕陽網格、舊電視雜訊。
 
+![復古 Y2K／Synthwave／VHS／CRT 預覽](../examples/07-retro-y2k-vhs/preview.gif)
+
 - **Mografy 難易度**：中（★★★☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.7
 - **範例碼**：[`examples/07-retro-y2k-vhs/`](../examples/07-retro-y2k-vhs/)（自製，MIT）

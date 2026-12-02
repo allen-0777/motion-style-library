@@ -2,6 +2,8 @@
 
 > 粗黑框、硬陰影、高飽和色塊、等寬字；硬切與方塊位移。
 
+![新粗獷 Neo-brutalism 預覽](../examples/05-neo-brutalism/preview.gif)
+
 - **Mografy 難易度**：容易（★☆☆☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.5
 - **範例碼**：[`examples/05-neo-brutalism/`](../examples/05-neo-brutalism/)（自製，MIT）

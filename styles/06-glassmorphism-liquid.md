@@ -2,6 +2,8 @@
 
 > 半透明模糊卡片、光暈漸層、液態形變；蘋果 Liquid Glass 質感。
 
+![玻璃擬態／Aurora／液態 預覽](../examples/06-glassmorphism-liquid/preview.gif)
+
 - **Mografy 難易度**：中到難（★★★★☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.6、X 風格 6、IG/FB/TikTok S7 的玻璃質感部分
 - **範例碼**：[`examples/06-glassmorphism-liquid/`](../examples/06-glassmorphism-liquid/)（自製，MIT）

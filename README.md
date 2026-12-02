@@ -12,20 +12,20 @@
 
 | # | 風格 | 一句話 | Mografy 難易度 | 縮圖 | 風格頁 | 範例碼 |
 |---|---|---|---|---|---|---|
-| 01 | 動態字體／逐字字幕 | 字是主角：逐字彈出的字幕、滿版超大字鉤子、金句字卡、打字機。 | 容易（★☆☆☆☆） | [![01-kinetic-typography](assets/thumbs/01-kinetic-typography.jpg)](examples/01-kinetic-typography/preview.mp4) | [styles/01-kinetic-typography.md](styles/01-kinetic-typography.md) | [examples/01-kinetic-typography/](examples/01-kinetic-typography/) |
-| 02 | 扁平向量／貼紙／白板手繪 Explainer | 實色塊、圓潤造型、輕微回彈；貼紙彈入、白板一筆一筆畫出來。 | 容易（★☆☆☆☆） | [![02-flat-vector-explainer](assets/thumbs/02-flat-vector-explainer.jpg)](examples/02-flat-vector-explainer/preview.mp4) | [styles/02-flat-vector-explainer.md](styles/02-flat-vector-explainer.md) | [examples/02-flat-vector-explainer/](examples/02-flat-vector-explainer/) |
-| 03 | 資料視覺化／儀表板／資訊圖卡動態化 | 數字計數、長條競賽、折線畫出來；暗色儀表板；把圖文懶人包變成會動的字卡。 | 容易（★☆☆☆☆） | [![03-data-viz-animation](assets/thumbs/03-data-viz-animation.jpg)](examples/03-data-viz-animation/preview.mp4) | [styles/03-data-viz-animation.md](styles/03-data-viz-animation.md) | [examples/03-data-viz-animation/](examples/03-data-viz-animation/) |
-| 04 | 新聞快訊／紙拼貼／Vox 式編輯風 | 快訊標籤與標題條；米色紙底、螢光筆、橡皮章、來源標籤；Vox 式拼貼解說。 | 中（★★☆☆☆） | [![04-news-collage-editorial](assets/thumbs/04-news-collage-editorial.jpg)](examples/04-news-collage-editorial/preview.mp4) | [styles/04-news-collage-editorial.md](styles/04-news-collage-editorial.md) | [examples/04-news-collage-editorial/](examples/04-news-collage-editorial/) |
-| 05 | 新粗獷 Neo-brutalism | 粗黑框、硬陰影、高飽和色塊、等寬字；硬切與方塊位移。 | 容易（★☆☆☆☆） | [![05-neo-brutalism](assets/thumbs/05-neo-brutalism.jpg)](examples/05-neo-brutalism/preview.mp4) | [styles/05-neo-brutalism.md](styles/05-neo-brutalism.md) | [examples/05-neo-brutalism/](examples/05-neo-brutalism/) |
-| 06 | 玻璃擬態／Aurora／液態 | 半透明模糊卡片、光暈漸層、液態形變；蘋果 Liquid Glass 質感。 | 中到難（★★★★☆） | [![06-glassmorphism-liquid](assets/thumbs/06-glassmorphism-liquid.jpg)](examples/06-glassmorphism-liquid/preview.mp4) | [styles/06-glassmorphism-liquid.md](styles/06-glassmorphism-liquid.md) | [examples/06-glassmorphism-liquid/](examples/06-glassmorphism-liquid/) |
-| 07 | 復古 Y2K／Synthwave／VHS／CRT | 掃描線、色偏、霓虹、夕陽網格、舊電視雜訊。 | 中（★★★☆☆） | [![07-retro-y2k-vhs](assets/thumbs/07-retro-y2k-vhs.jpg)](examples/07-retro-y2k-vhs/preview.mp4) | [styles/07-retro-y2k-vhs.md](styles/07-retro-y2k-vhs.md) | [examples/07-retro-y2k-vhs/](examples/07-retro-y2k-vhs/) |
-| 08 | 像素／終端機／ASCII／科幻 HUD | 黑底綠或琥珀字、游標閃爍、像素精靈、HUD 框線描繪。 | 容易（★☆☆☆☆） | [![08-pixel-terminal-hud](assets/thumbs/08-pixel-terminal-hud.jpg)](examples/08-pixel-terminal-hud/preview.mp4) | [styles/08-pixel-terminal-hud.md](styles/08-pixel-terminal-hud.md) | [examples/08-pixel-terminal-hud/](examples/08-pixel-terminal-hud/) |
-| 09 | 水墨 sumi-e／手繪筆觸 | 墨色濃淡、留白、朱紅印章、毛筆質感；霧氣、卷軸、水氣滲透的轉場。 | 中到難（★★★★☆） | [![09-sumi-e-ink](assets/thumbs/09-sumi-e-ink.jpg)](examples/09-sumi-e-ink/preview.mp4) | [styles/09-sumi-e-ink.md](styles/09-sumi-e-ink.md) | [examples/09-sumi-e-ink/](examples/09-sumi-e-ink/) |
-| 10 | Isometric 等角視角 | 2.5D 方塊世界、線稿、系統與資料流程；鏡頭慢速旋轉。 | 中（★★★☆☆） | [![10-isometric](assets/thumbs/10-isometric.jpg)](examples/10-isometric/preview.mp4) | [styles/10-isometric.md](styles/10-isometric.md) | [examples/10-isometric/](examples/10-isometric/) |
-| 11 | 印刷質感：Riso／半調／Bauhaus／Swiss | 套色錯位與網點、紙紋；Bauhaus 幾何；Swiss 網格加巨型無襯線字。 | 中（★★★☆☆） | [![11-print-risograph-swiss](assets/thumbs/11-print-risograph-swiss.jpg)](examples/11-print-risograph-swiss/preview.mp4) | [styles/11-print-risograph-swiss.md](styles/11-print-risograph-swiss.md) | [examples/11-print-risograph-swiss/](examples/11-print-risograph-swiss/) |
-| 12 | UI／通知／對話泡泡／SaaS 介面（含 3D 立體字） | 用手機介面元件說故事：通知膠囊、聊天泡泡、widget、SaaS 柔和漸層卡片。 | 中（★★☆☆☆） | [![12-ui-widget-chat](assets/thumbs/12-ui-widget-chat.jpg)](examples/12-ui-widget-chat/preview.mp4) | [styles/12-ui-widget-chat.md](styles/12-ui-widget-chat.md) | [examples/12-ui-widget-chat/](examples/12-ui-widget-chat/) |
+| 01 | 動態字體／逐字字幕 | 字是主角：逐字彈出的字幕、滿版超大字鉤子、金句字卡、打字機。 | 容易（★☆☆☆☆） | [![01-kinetic-typography](examples/01-kinetic-typography/preview.gif)](examples/01-kinetic-typography/preview.mp4) | [styles/01-kinetic-typography.md](styles/01-kinetic-typography.md) | [examples/01-kinetic-typography/](examples/01-kinetic-typography/) |
+| 02 | 扁平向量／貼紙／白板手繪 Explainer | 實色塊、圓潤造型、輕微回彈；貼紙彈入、白板一筆一筆畫出來。 | 容易（★☆☆☆☆） | [![02-flat-vector-explainer](examples/02-flat-vector-explainer/preview.gif)](examples/02-flat-vector-explainer/preview.mp4) | [styles/02-flat-vector-explainer.md](styles/02-flat-vector-explainer.md) | [examples/02-flat-vector-explainer/](examples/02-flat-vector-explainer/) |
+| 03 | 資料視覺化／儀表板／資訊圖卡動態化 | 數字計數、長條競賽、折線畫出來；暗色儀表板；把圖文懶人包變成會動的字卡。 | 容易（★☆☆☆☆） | [![03-data-viz-animation](examples/03-data-viz-animation/preview.gif)](examples/03-data-viz-animation/preview.mp4) | [styles/03-data-viz-animation.md](styles/03-data-viz-animation.md) | [examples/03-data-viz-animation/](examples/03-data-viz-animation/) |
+| 04 | 新聞快訊／紙拼貼／Vox 式編輯風 | 快訊標籤與標題條；米色紙底、螢光筆、橡皮章、來源標籤；Vox 式拼貼解說。 | 中（★★☆☆☆） | [![04-news-collage-editorial](examples/04-news-collage-editorial/preview.gif)](examples/04-news-collage-editorial/preview.mp4) | [styles/04-news-collage-editorial.md](styles/04-news-collage-editorial.md) | [examples/04-news-collage-editorial/](examples/04-news-collage-editorial/) |
+| 05 | 新粗獷 Neo-brutalism | 粗黑框、硬陰影、高飽和色塊、等寬字；硬切與方塊位移。 | 容易（★☆☆☆☆） | [![05-neo-brutalism](examples/05-neo-brutalism/preview.gif)](examples/05-neo-brutalism/preview.mp4) | [styles/05-neo-brutalism.md](styles/05-neo-brutalism.md) | [examples/05-neo-brutalism/](examples/05-neo-brutalism/) |
+| 06 | 玻璃擬態／Aurora／液態 | 半透明模糊卡片、光暈漸層、液態形變；蘋果 Liquid Glass 質感。 | 中到難（★★★★☆） | [![06-glassmorphism-liquid](examples/06-glassmorphism-liquid/preview.gif)](examples/06-glassmorphism-liquid/preview.mp4) | [styles/06-glassmorphism-liquid.md](styles/06-glassmorphism-liquid.md) | [examples/06-glassmorphism-liquid/](examples/06-glassmorphism-liquid/) |
+| 07 | 復古 Y2K／Synthwave／VHS／CRT | 掃描線、色偏、霓虹、夕陽網格、舊電視雜訊。 | 中（★★★☆☆） | [![07-retro-y2k-vhs](examples/07-retro-y2k-vhs/preview.gif)](examples/07-retro-y2k-vhs/preview.mp4) | [styles/07-retro-y2k-vhs.md](styles/07-retro-y2k-vhs.md) | [examples/07-retro-y2k-vhs/](examples/07-retro-y2k-vhs/) |
+| 08 | 像素／終端機／ASCII／科幻 HUD | 黑底綠或琥珀字、游標閃爍、像素精靈、HUD 框線描繪。 | 容易（★☆☆☆☆） | [![08-pixel-terminal-hud](examples/08-pixel-terminal-hud/preview.gif)](examples/08-pixel-terminal-hud/preview.mp4) | [styles/08-pixel-terminal-hud.md](styles/08-pixel-terminal-hud.md) | [examples/08-pixel-terminal-hud/](examples/08-pixel-terminal-hud/) |
+| 09 | 水墨 sumi-e／手繪筆觸 | 墨色濃淡、留白、朱紅印章、毛筆質感；霧氣、卷軸、水氣滲透的轉場。 | 中到難（★★★★☆） | [![09-sumi-e-ink](examples/09-sumi-e-ink/preview.gif)](examples/09-sumi-e-ink/preview.mp4) | [styles/09-sumi-e-ink.md](styles/09-sumi-e-ink.md) | [examples/09-sumi-e-ink/](examples/09-sumi-e-ink/) |
+| 10 | Isometric 等角視角 | 2.5D 方塊世界、線稿、系統與資料流程；鏡頭慢速旋轉。 | 中（★★★☆☆） | [![10-isometric](examples/10-isometric/preview.gif)](examples/10-isometric/preview.mp4) | [styles/10-isometric.md](styles/10-isometric.md) | [examples/10-isometric/](examples/10-isometric/) |
+| 11 | 印刷質感：Riso／半調／Bauhaus／Swiss | 套色錯位與網點、紙紋；Bauhaus 幾何；Swiss 網格加巨型無襯線字。 | 中（★★★☆☆） | [![11-print-risograph-swiss](examples/11-print-risograph-swiss/preview.gif)](examples/11-print-risograph-swiss/preview.mp4) | [styles/11-print-risograph-swiss.md](styles/11-print-risograph-swiss.md) | [examples/11-print-risograph-swiss/](examples/11-print-risograph-swiss/) |
+| 12 | UI／通知／對話泡泡／SaaS 介面（含 3D 立體字） | 用手機介面元件說故事：通知膠囊、聊天泡泡、widget、SaaS 柔和漸層卡片。 | 中（★★☆☆☆） | [![12-ui-widget-chat](examples/12-ui-widget-chat/preview.gif)](examples/12-ui-widget-chat/preview.mp4) | [styles/12-ui-widget-chat.md](styles/12-ui-widget-chat.md) | [examples/12-ui-widget-chat/](examples/12-ui-widget-chat/) |
 
-> 「縮圖」是各風格**自製範例**的預覽畫面（點縮圖開啟 7 秒預覽影片 `examples/<slug>/preview.mp4`）；沒有任何他人作品的截圖。
+> 「縮圖」是各風格**自製範例**的預覽畫面（GIF 直接在 GitHub 上播放；點圖開啟 7 秒預覽影片 `examples/<slug>/preview.mp4`，有配樂）；沒有任何他人作品的截圖。
 > 難易度是整理者依 Mografy 能力（Canvas 2D、`cinema`、`cjk`、`three`、`d3`、`p5`、`music`、`stage` 等 extras）做的判斷，未必逐項實測。
 
 ## 平台安全區與長度速查
@@ -65,8 +65,8 @@
 ```
 README.md        本檔
 styles/          12 種風格說明
-examples/        各風格的 Mografy 自製範例碼（含 preview.mp4／preview.jpg）
-assets/thumbs/   總覽表縮圖（取自自製範例）
+examples/        各風格的 Mografy 自製範例碼（含 preview.gif／mp4／jpg）
+assets/thumbs/   靜態縮圖（取自自製範例）；總覽表改用各範例的 preview.gif
 docs/research/   三份研究底稿副本（GitHub、X/Threads、IG/FB/TikTok）
 sources.md       所有來源連結（含 star 數查詢日、未驗證標註）
 tools.md         工具與框架

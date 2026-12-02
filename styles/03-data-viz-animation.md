@@ -2,6 +2,8 @@
 
 > 數字計數、長條競賽、折線畫出來；暗色儀表板；把圖文懶人包變成會動的字卡。
 
+![資料視覺化／儀表板／資訊圖卡動態化 預覽](../examples/03-data-viz-animation/preview.gif)
+
 - **Mografy 難易度**：容易（★☆☆☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.3、X 風格 8、IG/FB/TikTok S3（資訊圖卡動態化）與 S4（敘事式數據視覺化）
 - **範例碼**：[`examples/03-data-viz-animation/`](../examples/03-data-viz-animation/)（自製，MIT）

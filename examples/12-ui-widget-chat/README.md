@@ -1,6 +1,8 @@
 # 12-ui-widget-chat：對話介面 / 小工具卡片
 
-![preview](preview.jpg)
+[![preview](preview.gif)](preview.mp4)
+
+_GIF 為縮小版（無聲）；點圖可看有配樂的 `preview.mp4`，靜態圖為 `preview.jpg`。_
 
 `preview.mp4`：1080×1920、30 fps、7 秒，含 Mografy 內建音樂生成器自製的短配樂（可在 `mografy.json` 把 `audio` 整段刪掉變無聲）。
 

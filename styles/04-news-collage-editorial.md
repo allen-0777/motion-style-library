@@ -2,6 +2,8 @@
 
 > 快訊標籤與標題條；米色紙底、螢光筆、橡皮章、來源標籤；Vox 式拼貼解說。
 
+![新聞快訊／紙拼貼／Vox 式編輯風 預覽](../examples/04-news-collage-editorial/preview.gif)
+
 - **Mografy 難易度**：中（★★☆☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.4、X 風格 4、IG/FB/TikTok S8（新聞快訊風）與 S9（拼貼／Lo-fi／紙質顆粒）
 - **範例碼**：[`examples/04-news-collage-editorial/`](../examples/04-news-collage-editorial/)（自製，MIT）

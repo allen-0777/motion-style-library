@@ -2,7 +2,9 @@
 
 紙張底、襯線報頭、剪貼勒索信標題、撕邊照片加膠帶、蓋章，用停格節奏表現手作感。
 
-![preview](preview.jpg)
+[![preview](preview.gif)](preview.mp4)
+
+_GIF 為縮小版（無聲）；點圖可看有配樂的 `preview.mp4`，靜態圖為 `preview.jpg`。_
 
 `preview.mp4`：1080×1920、30 fps、7.5 秒，附 Mografy 內建音樂生成器做的短配樂（可靜音）。
 

@@ -2,6 +2,8 @@
 
 > 字是主角：逐字彈出的字幕、滿版超大字鉤子、金句字卡、打字機。
 
+![動態字體／逐字字幕 預覽](../examples/01-kinetic-typography/preview.gif)
+
 - **Mografy 難易度**：容易（★☆☆☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.1、X 風格 1／2／3、IG/FB/TikTok S1／S2
 - **範例碼**：[`examples/01-kinetic-typography/`](../examples/01-kinetic-typography/)（自製，MIT）

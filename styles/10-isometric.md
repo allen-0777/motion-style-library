@@ -2,6 +2,8 @@
 
 > 2.5D 方塊世界、線稿、系統與資料流程；鏡頭慢速旋轉。
 
+![Isometric 等角視角 預覽](../examples/10-isometric/preview.gif)
+
 - **Mografy 難易度**：中（★★★☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.10
 - **範例碼**：[`examples/10-isometric/`](../examples/10-isometric/)（自製，MIT）

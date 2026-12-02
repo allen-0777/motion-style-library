@@ -2,6 +2,8 @@
 
 > 實色塊、圓潤造型、輕微回彈；貼紙彈入、白板一筆一筆畫出來。
 
+![扁平向量／貼紙／白板手繪 Explainer 預覽](../examples/02-flat-vector-explainer/preview.gif)
+
 - **Mografy 難易度**：容易（★☆☆☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.2、IG/FB/TikTok S5（白板／手繪／線稿）與 S6（扁平向量＋固定角色）
 - **範例碼**：[`examples/02-flat-vector-explainer/`](../examples/02-flat-vector-explainer/)（自製，MIT）

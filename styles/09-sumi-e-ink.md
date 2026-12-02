@@ -2,6 +2,8 @@
 
 > 墨色濃淡、留白、朱紅印章、毛筆質感；霧氣、卷軸、水氣滲透的轉場。
 
+![水墨 sumi-e／手繪筆觸 預覽](../examples/09-sumi-e-ink/preview.gif)
+
 - **Mografy 難易度**：中到難（★★★★☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.9
 - **範例碼**：[`examples/09-sumi-e-ink/`](../examples/09-sumi-e-ink/)（自製，MIT）

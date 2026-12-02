@@ -2,6 +2,8 @@
 
 > 黑底綠或琥珀字、游標閃爍、像素精靈、HUD 框線描繪。
 
+![像素／終端機／ASCII／科幻 HUD 預覽](../examples/08-pixel-terminal-hud/preview.gif)
+
 - **Mografy 難易度**：容易（★☆☆☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.8
 - **範例碼**：[`examples/08-pixel-terminal-hud/`](../examples/08-pixel-terminal-hud/)（自製，MIT）

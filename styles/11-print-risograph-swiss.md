@@ -2,6 +2,8 @@
 
 > 套色錯位與網點、紙紋；Bauhaus 幾何；Swiss 網格加巨型無襯線字。
 
+![印刷質感：Riso／半調／Bauhaus／Swiss 預覽](../examples/11-print-risograph-swiss/preview.gif)
+
 - **Mografy 難易度**：中（★★★☆☆，作者判斷，未必實測）
 - **整併自**：GitHub 2.11、X 風格 7（瑞士／包浩斯幾何標題）、S9 的顆粒質感
 - **範例碼**：[`examples/11-print-risograph-swiss/`](../examples/11-print-risograph-swiss/)（自製，MIT）
