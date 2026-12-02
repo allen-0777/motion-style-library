@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "film": "05-neo-brutalism",
+ "duration": 7.5,
+ "bpm": 128,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "G",
+ "mode": "major",
+ "mood": "playful",
+ "rhythm": "flowing",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "slam",
+   "start": 0,
+   "end": 4.4,
+   "mood": "playful",
+   "energy": 0.55
+  },
+  {
+   "name": "press",
+   "start": 4.4,
+   "end": 7.5,
+   "mood": "tech",
+   "energy": 0.5
+  }
+ ],
+ "hits": [
+  {
+   "at": 0.15,
+   "kind": "impact"
+  },
+  {
+   "at": 1.8,
+   "kind": "whoosh"
+  },
+  {
+   "at": 4.6,
+   "kind": "impact"
+  },
+  {
+   "at": 7.0,
+   "kind": "resolve"
+  }
+ ]
+}

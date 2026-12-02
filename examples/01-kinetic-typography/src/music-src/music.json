@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "film": "01-kinetic-typography",
+ "duration": 7.5,
+ "bpm": 120,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "A",
+ "mode": "minor",
+ "mood": "tech",
+ "rhythm": "flowing",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "slam",
+   "start": 0,
+   "end": 5.0,
+   "mood": "tech",
+   "energy": 0.5
+  },
+  {
+   "name": "keyword",
+   "start": 5.0,
+   "end": 7.5,
+   "mood": "hopeful",
+   "energy": 0.4
+  }
+ ],
+ "hits": [
+  {
+   "at": 0.15,
+   "kind": "whoosh"
+  },
+  {
+   "at": 2.45,
+   "kind": "impact"
+  },
+  {
+   "at": 5.0,
+   "kind": "whoosh"
+  },
+  {
+   "at": 7.0,
+   "kind": "resolve"
+  }
+ ]
+}

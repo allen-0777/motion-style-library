@@ -1,0 +1,2 @@
+# 12 對話介面 / 小工具卡片
+Lilac→peach gradient ground with 3 drifting blobs. Frosted white cards (alpha 0.86) with a two-layer violet shadow (blur 50 + blur 8). User bubble violet gradient, bot bubble white. Pop = spring scale 0.82→1 + 24 px rise, anchored to the bubble corner. Widgets: weather (sparkline reveal), ring (76%). All Noto Sans CJK TC Bold. Text/UI inside y 270..1200. Generic design, not a copy of any app.

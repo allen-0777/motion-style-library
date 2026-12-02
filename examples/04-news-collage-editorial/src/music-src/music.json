@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "film": "04-news-collage-editorial",
+ "duration": 7.5,
+ "bpm": 96,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "E",
+ "mode": "minor",
+ "mood": "calm",
+ "rhythm": "flowing",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "paper",
+   "start": 0,
+   "end": 4.0,
+   "mood": "calm",
+   "energy": 0.3
+  },
+  {
+   "name": "stamp",
+   "start": 4.0,
+   "end": 7.5,
+   "mood": "tense",
+   "energy": 0.35
+  }
+ ],
+ "hits": [
+  {
+   "at": 1.5,
+   "kind": "pop"
+  },
+  {
+   "at": 4.0,
+   "kind": "whoosh"
+  },
+  {
+   "at": 5.0,
+   "kind": "impact"
+  },
+  {
+   "at": 7.0,
+   "kind": "resolve"
+  }
+ ]
+}

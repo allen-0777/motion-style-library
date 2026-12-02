@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "film": "11-print-risograph-swiss",
+ "duration": 7.0,
+ "bpm": 112,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "G",
+ "mode": "major",
+ "mood": "warm",
+ "rhythm": "pulse",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "main",
+   "start": 0,
+   "end": 7.0,
+   "mood": "warm",
+   "energy": [
+    0.25,
+    0.5
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": 0.35,
+   "kind": "whoosh",
+   "length": 0.6,
+   "note": "title lines"
+  },
+  {
+   "at": 0.9,
+   "kind": "pop",
+   "note": "pink plate"
+  },
+  {
+   "at": 1.5,
+   "kind": "gather",
+   "length": 0.8,
+   "note": "halftone"
+  },
+  {
+   "at": 2.6,
+   "kind": "pop",
+   "note": "yellow plate"
+  }
+ ]
+}

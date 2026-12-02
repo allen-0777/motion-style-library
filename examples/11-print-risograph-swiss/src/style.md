@@ -1,0 +1,2 @@
+# 11 孔版印刷 × 瑞士網格
+Paper #F1ECE0. Inks (multiply): pink #FF4FA0, blue #3558FF, yellow #FFD52E, black #1B1B20. Space Grotesk / Space Mono for Latin, Noto Sans CJK TC Bold for CJK, flush-left on a 3-column hairline grid. Plates misregister by up to ±25 px at the start and settle to ±2 px with a 6 fps wobble. Halftone dots grow with distance and gradient. Grain: paper-coloured voids + ink specks. Text lives in y 270..1200.

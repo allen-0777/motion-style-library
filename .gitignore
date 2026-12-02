@@ -1,0 +1,15 @@
+# 研究原始資料（不放進 repo；整理後的版本在 docs/research/）
+/research/
+gh_raw*.txt
+readmes/
+_raw/
+**/_raw/
+# 下載的他人影片與工作檔（絕對不可放進 repo）
+motion-style-work/
+**/motion-style-work/
+vid/
+# 建置腳本與暫存
+_build/
+node_modules/
+.DS_Store
+*.log

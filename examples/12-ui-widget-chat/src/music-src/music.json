@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "film": "12-ui-widget-chat",
+ "duration": 7.0,
+ "bpm": 92,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "F",
+ "mode": "major",
+ "mood": "hopeful",
+ "rhythm": "flowing",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "main",
+   "start": 0,
+   "end": 7.0,
+   "mood": "hopeful",
+   "energy": [
+    0.25,
+    0.45
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": 0.1,
+   "kind": "whoosh",
+   "length": 0.5,
+   "note": "header"
+  },
+  {
+   "at": 0.7,
+   "kind": "pop",
+   "note": "user msg"
+  },
+  {
+   "at": 2.4,
+   "kind": "pop",
+   "note": "bot msg"
+  },
+  {
+   "at": 3.0,
+   "kind": "pop",
+   "note": "widget"
+  },
+  {
+   "at": 3.5,
+   "kind": "sparkle",
+   "count": 3,
+   "every": 0.12,
+   "note": "ring"
+  },
+  {
+   "at": 5.1,
+   "kind": "pop",
+   "note": "input"
+  }
+ ]
+}

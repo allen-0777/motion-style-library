@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "film": "06-glassmorphism-liquid",
+ "duration": 7.5,
+ "bpm": 80,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "F",
+ "mode": "major",
+ "mood": "warm",
+ "rhythm": "flowing",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "flow",
+   "start": 0,
+   "end": 4.4,
+   "mood": "warm",
+   "energy": 0.25
+  },
+  {
+   "name": "glow",
+   "start": 4.4,
+   "end": 7.5,
+   "mood": "hopeful",
+   "energy": 0.3
+  }
+ ],
+ "hits": [
+  {
+   "at": 1.8,
+   "kind": "swirl"
+  },
+  {
+   "at": 4.4,
+   "kind": "whoosh"
+  },
+  {
+   "at": 7.0,
+   "kind": "resolve"
+  }
+ ]
+}

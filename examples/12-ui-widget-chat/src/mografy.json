@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "12-ui-widget-chat",
+  "scene": "scenes/main.ts",
+  "seed": 7,
+  "params": {},
+  "fonts": [
+    {
+      "family": "Noto Sans CJK TC",
+      "path": "assets/NotoSansCJKtc-Bold-film.otf",
+      "weight": 700
+    }
+  ],
+  "review": {
+    "times": [
+      0.3,
+      1.2,
+      2.4,
+      3.6,
+      4.8,
+      6.0,
+      6.8
+    ]
+  },
+  "aspectRatio": "9:16",
+  "audio": {
+    "path": "assets/music.mp3",
+    "bpm": 92,
+    "offset": 0,
+    "beatsPerBar": 4,
+    "gain": 1
+  },
+  "render": {
+    "scale": 1,
+    "fps": 30,
+    "codec": "h264",
+    "includeAudio": true,
+    "samples": 1,
+    "crf": 23,
+    "glow": 0,
+    "grain": 0
+  }
+}

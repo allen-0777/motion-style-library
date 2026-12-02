@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "film": "08-pixel-terminal-hud",
+ "duration": 7.0,
+ "bpm": 120,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "C",
+ "mode": "minor",
+ "mood": "tech",
+ "rhythm": "pulse",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "main",
+   "start": 0,
+   "end": 7.0,
+   "mood": "tech",
+   "energy": [
+    0.3,
+    0.6
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": 0.2,
+   "kind": "whoosh",
+   "length": 0.8,
+   "note": "title wipe"
+  },
+  {
+   "at": 1.2,
+   "kind": "ticks",
+   "count": 10,
+   "every": 0.0625,
+   "note": "typing 1"
+  },
+  {
+   "at": 2.4,
+   "kind": "ticks",
+   "count": 10,
+   "every": 0.0625,
+   "note": "typing 2"
+  },
+  {
+   "at": 3.6,
+   "kind": "ticks",
+   "count": 8,
+   "every": 0.19,
+   "note": "progress"
+  },
+  {
+   "at": 5.2,
+   "kind": "sparkle",
+   "count": 4,
+   "every": 0.12,
+   "note": "done"
+  }
+ ]
+}

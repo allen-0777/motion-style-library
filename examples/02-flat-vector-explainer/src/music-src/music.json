@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "film": "02-flat-vector-explainer",
+ "duration": 7.5,
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "C",
+ "mode": "major",
+ "mood": "playful",
+ "rhythm": "flowing",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "steps",
+   "start": 0,
+   "end": 5.4,
+   "mood": "playful",
+   "energy": 0.4
+  },
+  {
+   "name": "recap",
+   "start": 5.4,
+   "end": 7.5,
+   "mood": "hopeful",
+   "energy": 0.35
+  }
+ ],
+ "hits": [
+  {
+   "at": 1.3,
+   "kind": "pop"
+  },
+  {
+   "at": 2.5,
+   "kind": "pop"
+  },
+  {
+   "at": 3.7,
+   "kind": "pop"
+  },
+  {
+   "at": 6.9,
+   "kind": "resolve"
+  }
+ ]
+}

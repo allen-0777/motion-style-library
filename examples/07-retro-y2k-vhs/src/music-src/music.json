@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "film": "07-retro-y2k-vhs",
+ "duration": 7.0,
+ "bpm": 96,
+ "beatsPerBar": 4,
+ "offset": 0,
+ "key": "A",
+ "mode": "minor",
+ "mood": "cosmic",
+ "rhythm": "pulse",
+ "seed": 5,
+ "sections": [
+  {
+   "name": "main",
+   "start": 0,
+   "end": 7.0,
+   "mood": "cosmic",
+   "energy": [
+    0.3,
+    0.55
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": 0.5,
+   "kind": "impact",
+   "note": "power on"
+  },
+  {
+   "at": 0.9,
+   "kind": "whoosh",
+   "length": 0.8,
+   "note": "title"
+  },
+  {
+   "at": 3.2,
+   "kind": "sweep",
+   "length": 0.5,
+   "note": "tear 1"
+  },
+  {
+   "at": 5.6,
+   "kind": "sweep",
+   "length": 0.5,
+   "note": "tear 2"
+  }
+ ]
+}

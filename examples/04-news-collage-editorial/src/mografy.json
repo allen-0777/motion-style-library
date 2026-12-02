@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "04-news-collage-editorial",
+  "scene": "scenes/main.ts",
+  "seed": 1,
+  "params": {},
+  "fonts": [
+    {
+      "family": "Demo Sans",
+      "path": "assets/DemoSans-Bold.otf",
+      "weight": 700
+    },
+    {
+      "family": "Demo Sans",
+      "path": "assets/DemoSans-Regular.otf",
+      "weight": 400
+    },
+    {
+      "family": "Demo Serif",
+      "path": "assets/DemoSerif-Bold.otf",
+      "weight": 700
+    }
+  ],
+  "aspectRatio": "9:16",
+  "review": {
+    "times": [
+      0.5,
+      1.5,
+      2.5,
+      3.5,
+      4.5,
+      5.5,
+      6.5,
+      7.3
+    ]
+  },
+  "audio": {
+    "path": "assets/music.mp3",
+    "bpm": 96,
+    "offset": 0,
+    "beatsPerBar": 4,
+    "gain": 0.8
+  },
+  "render": {
+    "scale": 1,
+    "fps": 30,
+    "codec": "h264",
+    "includeAudio": true,
+    "samples": 1,
+    "crf": 23,
+    "glow": 0,
+    "grain": 0
+  }
+}
